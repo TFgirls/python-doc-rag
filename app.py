@@ -14,7 +14,7 @@ with st.sidebar:
     st.caption(f"当前数据集：{_DOCSET_LABEL}（DOCSET={DOCSET}，collection={COLLECTION}）")
     st.caption(f"预置数据目录：{PRESET_DOCS_DIR}")
     if st.button("🔄 建立 / 刷新预置知识库", use_container_width=True):
-        with st.spinner("解析并建立向量索引（首次会下载中文向量模型，请稍候）..."):
+        with sts.spinner("解析并建立向量索引（首次会下载中文向量模型，请稍候）..."):
             n = ingest_preset()
         st.success(f"预置知识库完成，共 {n} 个文本片段")
 
